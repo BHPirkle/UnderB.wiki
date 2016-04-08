@@ -5,7 +5,7 @@
 
 **Future Plans** [Incomplete]
 
-**Contact Information** [Incomplete]
+[**Contact Information**](https://github.com/BHPirkle/UnderB/wiki/Contact-Info)
 
 UnderB is simply short for Underbutt, my silly game.
 
