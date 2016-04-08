@@ -1,4 +1,4 @@
-# ![](http://i.imgur.com/Twq7JLC.png) The UnderB Project ![](http://i.imgur.com/D6TxGVK.png)
+# ![](http://i.imgur.com/Twq7JLC.png) The UnderB Project
 **Story** [Incomplete]
 
 **Goals** [Incomplete]
