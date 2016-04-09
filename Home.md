@@ -1,7 +1,7 @@
 # ![](http://i.imgur.com/Twq7JLC.png) The UnderB Project
 **Story** [Incomplete]
 
-**Goals** [Incomplete]
+[**Goals**](https://github.com/BHPirkle/UnderB/wiki/Goals)
 
 **Future Plans** [Incomplete]
 
