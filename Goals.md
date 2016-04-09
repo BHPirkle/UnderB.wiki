@@ -10,4 +10,4 @@ Main Goals:
  * Document all of my code for an easier understanding for everyone else.
  * More to add later?
 
-<- [Home](https://github.com/BHPirkle/UnderB/wiki/)
+<- [**Home**](https://github.com/BHPirkle/UnderB/wiki/)
