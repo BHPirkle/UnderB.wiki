@@ -3,7 +3,7 @@
 
 [**Goals**](https://github.com/BHPirkle/UnderB/wiki/Goals)
 
-**Future Plans** [Incomplete]
+[**Future Plans**](https://github.com/BHPirkle/UnderB/wiki/Future)
 
 [**Contact Information**](https://github.com/BHPirkle/UnderB/wiki/Contact-Info)
 
